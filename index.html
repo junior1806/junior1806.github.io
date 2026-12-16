@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>solutionsnowit.com — site em construção</title>
+<meta name="description" content="Site em construção. Enquanto isso, acesse o guia da Reforma Tributária.">
+<style>
+  :root { color-scheme: light dark; --bg:#0f172a; --fg:#e2e8f0; --muted:#94a3b8; --accent:#38bdf8; }
+  @media (prefers-color-scheme: light) { :root { --bg:#f8fafc; --fg:#0f172a; --muted:#475569; --accent:#0369a1; } }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; margin: 0; }
+  body { display:flex; align-items:center; justify-content:center; background:var(--bg); color:var(--fg);
+         font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; text-align:center; padding:24px; }
+  main { max-width: 520px; }
+  .gear { width: 120px; height: 120px; color: var(--accent); animation: spin 6s linear infinite; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  @media (prefers-reduced-motion: reduce) { .gear { animation-duration: 30s; } }
+  h1 { font-size: clamp(1.6rem, 5vw, 2.2rem); margin: 28px 0 8px; }
+  p { color: var(--muted); line-height: 1.6; margin: 0 0 12px; }
+  a.btn { display:inline-block; margin-top: 20px; padding: 12px 22px; border-radius: 10px; text-decoration:none;
+          background: var(--accent); color: var(--bg); font-weight: 600; }
+  a.btn:focus-visible { outline: 3px solid var(--fg); outline-offset: 3px; }
+  footer { margin-top: 40px; font-size: .85rem; color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <svg class="gear" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+    <path d="M19.14 12.94c.04-.31.06-.63.06-.94s-.02-.63-.06-.94l2.03-1.58a.49.49 0 0 0 .12-.61l-1.92-3.32a.49.49 0 0 0-.59-.22l-2.39.96a7.03 7.03 0 0 0-1.62-.94l-.36-2.54A.48.48 0 0 0 13.93 2h-3.84a.48.48 0 0 0-.48.41l-.36 2.54c-.59.24-1.13.56-1.62.94l-2.39-.96a.49.49 0 0 0-.59.22L2.73 8.47a.48.48 0 0 0 .12.61l2.03 1.58c-.04.31-.08.63-.08.94s.02.63.06.94l-2.03 1.58a.49.49 0 0 0-.12.61l1.92 3.32c.12.22.37.29.59.22l2.39-.96c.5.38 1.03.7 1.62.94l.36 2.54c.05.24.24.41.48.41h3.84c.24 0 .44-.17.47-.41l.36-2.54c.59-.24 1.13-.56 1.62-.94l2.39.96c.22.08.47 0 .59-.22l1.92-3.32a.48.48 0 0 0-.12-.61l-2.01-1.58zM12 15.6A3.6 3.6 0 1 1 12 8.4a3.6 3.6 0 0 1 0 7.2z"/>
+  </svg>
+  <h1>Site em construção</h1>
+  <p>Estamos preparando este espaço. Volte em breve.</p>
+  <p>Enquanto isso, veja o guia da Reforma Tributária do consumo (CBS, IBS e Imposto Seletivo), com conteúdo conferido em fontes oficiais.</p>
+  <a class="btn" href="/reforma-tributaria/">Abrir o guia da Reforma Tributária</a>
+  <footer>solutionsnowit.com</footer>
+</main>
+</body>
+</html>
