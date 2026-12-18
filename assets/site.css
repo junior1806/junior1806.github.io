@@ -108,3 +108,7 @@ footer.bottom a { color: var(--muted); }
 .notfound { min-height: 70vh; display: grid; place-items: center; text-align: center; }
 .notfound .actions { justify-content: center; }
 .notfound .sub { margin: 0 auto 28px; }
+.benefits { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); margin: 0 0 28px; }
+.benefits div { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 10px; padding: 14px 16px; }
+.benefits strong { display: block; margin-bottom: 4px; }
+.benefits span { color: var(--muted); font-size: .92rem; }
