@@ -1,14 +1,10 @@
 :root {
   /* Cores da marca Nowit (logotipo): azul-marinho #061862 e ciano #4cc9f0 */
-  color-scheme: light dark;
+  color-scheme: light;
   --bg: #f5f9fd; --bg2: #e9f1fa; --card: #ffffff; --line: #d3e0ee;
   --fg: #0a1f5c; --muted: #44566e; --accent: #0b6fb8; --accent-fg: #ffffff;
   --navy: #061862; --cyan: #4cc9f0;
   --radius: 14px; --max: 1120px;
-}
-@media (prefers-color-scheme: dark) {
-  :root { --bg: #071433; --bg2: #0a1b42; --card: #0f2352; --line: #1f3a73;
-          --fg: #e6f0ff; --muted: #a3b6d4; --accent: #4cc9f0; --accent-fg: #061862; }
 }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
