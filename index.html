@@ -3,38 +3,210 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
-<title>solutionsnowit.com — site em construção</title>
-<meta name="description" content="Site em construção. Enquanto isso, acesse o guia da Reforma Tributária.">
-<style>
-  :root { color-scheme: light dark; --bg:#0f172a; --fg:#e2e8f0; --muted:#94a3b8; --accent:#38bdf8; }
-  @media (prefers-color-scheme: light) { :root { --bg:#f8fafc; --fg:#0f172a; --muted:#475569; --accent:#0369a1; } }
-  * { box-sizing: border-box; }
-  html, body { height: 100%; margin: 0; }
-  body { display:flex; align-items:center; justify-content:center; background:var(--bg); color:var(--fg);
-         font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; text-align:center; padding:24px; }
-  main { max-width: 520px; }
-  .gear { width: 120px; height: 120px; color: var(--accent); animation: spin 6s linear infinite; }
-  @keyframes spin { to { transform: rotate(360deg); } }
-  @media (prefers-reduced-motion: reduce) { .gear { animation-duration: 30s; } }
-  h1 { font-size: clamp(1.6rem, 5vw, 2.2rem); margin: 28px 0 8px; }
-  p { color: var(--muted); line-height: 1.6; margin: 0 0 12px; }
-  a.btn { display:inline-block; margin-top: 20px; padding: 12px 22px; border-radius: 10px; text-decoration:none;
-          background: var(--accent); color: var(--bg); font-weight: 600; }
-  a.btn:focus-visible { outline: 3px solid var(--fg); outline-offset: 3px; }
-  footer { margin-top: 40px; font-size: .85rem; color: var(--muted); }
-</style>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<title>Nowit Tech Solutions | ServiceNow, IA para produtividade e atendimento no WhatsApp</title>
+<meta name="description" content="Consultoria em ServiceNow, consultoria em produtividade com IA e robô de atendimento no WhatsApp. A Nowit organiza o processo para a sua equipe focar no que importa.">
+<link rel="canonical" href="https://solutionsnowit.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Nowit Tech Solutions">
+<meta property="og:title" content="Nowit Tech Solutions">
+<meta property="og:description" content="Consultoria em ServiceNow, produtividade com IA e robô de atendimento no WhatsApp.">
+<meta property="og:url" content="https://solutionsnowit.com/">
+<meta property="og:image" content="https://solutionsnowit.com/assets/og-image.jpg">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#061862">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%23061862'/%3E%3Cpath d='M12 4v7' stroke='%234cc9f0' stroke-width='2.4' stroke-linecap='round'/%3E%3Cpath d='M7.5 7.2a6.5 6.5 0 1 0 9 0' fill='none' stroke='%234cc9f0' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="/assets/site.css">
 </head>
 <body>
-<main>
-  <svg class="gear" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-    <path d="M19.14 12.94c.04-.31.06-.63.06-.94s-.02-.63-.06-.94l2.03-1.58a.49.49 0 0 0 .12-.61l-1.92-3.32a.49.49 0 0 0-.59-.22l-2.39.96a7.03 7.03 0 0 0-1.62-.94l-.36-2.54A.48.48 0 0 0 13.93 2h-3.84a.48.48 0 0 0-.48.41l-.36 2.54c-.59.24-1.13.56-1.62.94l-2.39-.96a.49.49 0 0 0-.59.22L2.73 8.47a.48.48 0 0 0 .12.61l2.03 1.58c-.04.31-.08.63-.08.94s.02.63.06.94l-2.03 1.58a.49.49 0 0 0-.12.61l1.92 3.32c.12.22.37.29.59.22l2.39-.96c.5.38 1.03.7 1.62.94l.36 2.54c.05.24.24.41.48.41h3.84c.24 0 .44-.17.47-.41l.36-2.54c.59-.24 1.13-.56 1.62-.94l2.39.96c.22.08.47 0 .59-.22l1.92-3.32a.48.48 0 0 0-.12-.61l-2.01-1.58zM12 15.6A3.6 3.6 0 1 1 12 8.4a3.6 3.6 0 0 1 0 7.2z"/>
-  </svg>
-  <h1>Site em construção</h1>
-  <p>Estamos preparando este espaço. Volte em breve.</p>
-  <p>Enquanto isso, veja o guia da Reforma Tributária do consumo (CBS, IBS e Imposto Seletivo), com conteúdo conferido em fontes oficiais.</p>
-  <a class="btn" href="/reforma-tributaria/">Abrir o guia da Reforma Tributária</a>
-  <footer>solutionsnowit.com</footer>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="Nowit Tech Solutions, página inicial">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 3v8"/><path d="M6.8 6.6a7.5 7.5 0 1 0 10.4 0"/></svg>
+      <span>Now<b>IT</b></span>
+    </a>
+    <nav aria-label="Principal">
+      <ul>
+        <li><a href="#servicos">Serviços</a></li>
+        <li><a href="#servicenow">ServiceNow</a></li>
+        <li><a href="#ia">IA</a></li>
+        <li><a href="#whatsapp">WhatsApp</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo">
+
+  <section class="hero">
+    <div class="wrap">
+      <img class="hero-banner" src="/assets/nowit-banner.jpg" srcset="/assets/nowit-banner-700.jpg 700w, /assets/nowit-banner.jpg 1400w" sizes="(max-width: 1160px) 100vw, 1120px" width="1400" height="350" alt="Nowit Tech Solutions. We script the process. You write the history.">
+      <p class="eyebrow">Tecnologia a serviço do processo</p>
+      <h1>A gente organiza o processo. A sua equipe faz a história.</h1>
+      <p class="lead">Consultoria em ServiceNow, produtividade com inteligência artificial e atendimento automático no WhatsApp. Menos trabalho repetitivo, mais tempo para o que gera resultado.</p>
+      <div class="actions">
+        <a class="btn" href="#contato">Falar com a Nowit</a>
+        <a class="btn ghost" href="#servicos">Ver serviços</a>
+      </div>
+      <ul class="chips" aria-label="Especialidades">
+        <li>ServiceNow</li><li>ITIL 4</li><li>ITSM</li><li>Catálogo de serviços</li><li>IA generativa</li><li>WhatsApp Business</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="servicos" class="alt">
+    <div class="wrap">
+      <h2>O que fazemos</h2>
+      <p class="sub">Três frentes, um mesmo objetivo: processos claros e pessoas livres para o trabalho que exige gente.</p>
+      <div class="grid">
+        <article class="card">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4M7 9h4M7 12h7"/></svg></div>
+          <h3>Consultoria em ServiceNow</h3>
+          <p>Implantação, evolução e sustentação da plataforma com visão de dono do produto, não só de quem configura.</p>
+          <ul><li>ITSM e catálogo de serviços</li><li>Processos alinhados ao ITIL 4</li><li>Painéis para gestão e diretoria</li></ul>
+          <a class="more" href="#servicenow">Saiba mais →</a>
+        </article>
+        <article class="card">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg></div>
+          <h3>Produtividade com IA</h3>
+          <p>Levamos a inteligência artificial para o dia a dia das pessoas da sua empresa, com uso seguro e resultado medido.</p>
+          <ul><li>Diagnóstico das tarefas que mais consomem tempo</li><li>Treinamento prático por área</li><li>Automações e assistentes sob medida</li></ul>
+          <a class="more" href="#ia">Saiba mais →</a>
+        </article>
+        <article class="card">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11.5a8 8 0 0 1-11.8 7L4 20l1.5-4.1A8 8 0 1 1 20 11.5z"/><path d="M9 10h6M9 13h4"/></svg></div>
+          <h3>Robô de atendimento no WhatsApp</h3>
+          <p>Atendimento automático 24 horas pela API oficial do WhatsApp, com passagem para uma pessoa quando o cliente precisa.</p>
+          <ul><li>Fluxos guiados e protocolo automático</li><li>Botão para falar com atendente</li><li>Fotos, áudios e localização no atendimento</li></ul>
+          <a class="more" href="#whatsapp">Saiba mais →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="servicenow">
+    <div class="wrap product">
+      <div>
+        <p class="eyebrow">Consultoria em ServiceNow</p>
+        <h2>A plataforma trabalhando para o negócio</h2>
+        <p class="sub">Experiência como Platform Owner em grande empresa e atuação em ITSM para clientes internacionais. Falamos a língua da TI e a da diretoria.</p>
+        <ul class="checks">
+          <li><strong>ITSM completo:</strong> incidentes, requisições, problemas e mudanças com fluxos simples para quem usa.</li>
+          <li><strong>Catálogo de serviços:</strong> organização, limpeza e manutenção do catálogo, para o usuário achar o que precisa e a TI entregar no prazo.</li>
+          <li><strong>Governança ITIL 4:</strong> processos com dono, indicadores e melhoria contínua.</li>
+          <li><strong>Visibilidade para a gestão:</strong> painéis que mostram riscos e gargalos em linguagem de negócio.</li>
+        </ul>
+        <a class="btn" href="#contato">Conversar sobre ServiceNow</a>
+      </div>
+      <div class="panel">
+        <h3>Como trabalhamos</h3>
+        <ol class="steps">
+          <li><strong>Diagnóstico</strong><span>Olhamos a instância, os processos e os números de hoje.</span></li>
+          <li><strong>Plano</strong><span>Prioridades por impacto no negócio, com prazo e custo claros.</span></li>
+          <li><strong>Execução</strong><span>Entregas curtas, testadas e documentadas.</span></li>
+          <li><strong>Sustentação</strong><span>Acompanhamento contínuo e evolução da plataforma.</span></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section id="ia" class="alt">
+    <div class="wrap product">
+      <div>
+        <p class="eyebrow">Consultoria em produtividade com IA</p>
+        <h2>IA no dia a dia, não só na apresentação</h2>
+        <p class="sub">Ajudamos a sua equipe a usar inteligência artificial para ganhar tempo em tarefas reais, com segurança e sem expor dados da empresa.</p>
+        <ul class="checks">
+          <li><strong>Mapeamento:</strong> encontramos as tarefas repetitivas que mais consomem horas da equipe.</li>
+          <li><strong>Capacitação:</strong> treinamentos práticos por área, com exemplos do trabalho de cada um.</li>
+          <li><strong>Assistentes e automações:</strong> e-mails, relatórios, atas, documentos e análises com apoio de IA.</li>
+          <li><strong>Uso responsável:</strong> regras claras sobre o que pode e o que não pode ir para uma ferramenta de IA (LGPD).</li>
+        </ul>
+        <a class="btn" href="#contato">Quero aumentar a produtividade</a>
+      </div>
+      <div class="panel">
+        <h3>Para quem é</h3>
+        <p>Empresas que querem resultado com IA sem montar um time de tecnologia para isso.</p>
+        <ol class="steps">
+          <li><strong>Gestores</strong><span>Relatórios, análises e preparação de reuniões em minutos.</span></li>
+          <li><strong>Áreas administrativas</strong><span>Documentos, planilhas e e-mails com menos retrabalho.</span></li>
+          <li><strong>Atendimento e vendas</strong><span>Respostas padronizadas, propostas e acompanhamento de clientes.</span></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section id="whatsapp">
+    <div class="wrap product">
+      <div>
+        <p class="eyebrow">Robô de atendimento no WhatsApp</p>
+        <h2>Atendimento automático, sem perder o toque humano</h2>
+        <p class="sub">O WhatsApp foi feito para conversar com amigos, não para dar conta de dezenas de clientes ao mesmo tempo. O robô responde na hora, coleta as informações certas e entrega tudo organizado para a sua equipe.</p>
+        <div class="benefits">
+          <div><strong>Nenhum cliente sem resposta</strong><span>Atendimento 24 horas, inclusive à noite e no fim de semana.</span></div>
+          <div><strong>Menos tempo da equipe</strong><span>Perguntas repetidas resolvidas pelo robô; a equipe entra só quando precisa.</span></div>
+          <div><strong>Tudo registrado</strong><span>Cada contato vira um protocolo com histórico, fotos e status.</span></div>
+        </div>
+        <ul class="checks">
+          <li><strong>API oficial do WhatsApp Business:</strong> número verificado, sem risco de bloqueio por uso de aplicativos não oficiais.</li>
+          <li><strong>Fluxos guiados:</strong> menus e botões que levam o cliente direto ao que ele precisa, com número de protocolo.</li>
+          <li><strong>Atendente quando precisa:</strong> o cliente pede para falar com uma pessoa e o robô pausa; depois ele volta ao automático com um toque.</li>
+          <li><strong>Fotos, vídeos, áudios e localização:</strong> o robô recebe tudo e os áudios podem virar texto para a equipe.</li>
+          <li><strong>LGPD desde o primeiro contato:</strong> aviso de privacidade, consentimento e exclusão de dados a pedido.</li>
+          <li><strong>Integração sob medida:</strong> os dados do atendimento podem ir para a planilha, o CRM ou o sistema que a sua empresa já usa.</li>
+        </ul>
+        <div class="actions">
+          <a class="btn" href="#contato">Agendar uma demonstração</a>
+        </div>
+
+      </div>
+      <div class="panel" aria-label="Exemplo de conversa">
+        <h3>Exemplo de conversa</h3>
+        <div class="chat">
+          <div class="msg in">Olá! 👋 Sou o assistente virtual. Como posso ajudar?<br>1. Fazer um pedido<br>2. Acompanhar um protocolo<br>3. Falar com um atendente</div>
+          <div class="msg out">2</div>
+          <div class="msg in">Certo! Informe o número do seu protocolo.</div>
+          <div class="msg out">20261218-0042</div>
+          <div class="msg in">Seu protocolo está <strong>em andamento</strong>. Previsão de retorno: amanhã até 12h. Posso ajudar em mais alguma coisa?</div>
+          <p class="note">Conversa ilustrativa. Os fluxos são montados para cada negócio.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap">
+      <div class="banner">
+        <div>
+          <h3>Guia da Reforma Tributária</h3>
+          <p>Conteúdo gratuito sobre CBS, IBS e Imposto Seletivo, conferido em fontes oficiais.</p>
+        </div>
+        <a class="btn ghost" href="/reforma-tributaria/">Abrir o guia</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="contato" class="contact">
+    <div class="wrap">
+      <h2>Vamos conversar?</h2>
+      <p class="sub">Conte o que você precisa. Respondemos em até um dia útil com uma proposta de próximo passo.</p>
+      <div class="actions">
+        <a class="btn" href="mailto:contato@solutionsnowit.com?subject=Contato%20pelo%20site">contato@solutionsnowit.com</a>
+      </div>
+    </div>
+  </section>
+
 </main>
+
+<footer class="bottom">
+  <div class="wrap">
+    <span>© 2026 Nowit Tech Solutions · We script the process. You write the history.</span>
+    <span><a href="/reforma-tributaria/">Guia da Reforma Tributária</a></span>
+  </div>
+</footer>
 </body>
 </html>
