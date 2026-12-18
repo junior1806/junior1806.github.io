@@ -117,3 +117,6 @@ footer.bottom a { color: var(--muted); }
 .privacy { margin-top: 8px; }
 .privacy h3 { margin: 0 0 14px; }
 .fineprint { color: var(--muted); font-size: .9rem; max-width: 860px; margin: 0; padding: 16px 18px; border-left: 4px solid var(--accent); background: var(--bg2); border-radius: 8px; }
+.grid.four { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+@media (min-width: 1100px) { .grid.four { grid-template-columns: repeat(4, 1fr); } }
+.grid.four .card { padding: 24px; }
