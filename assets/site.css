@@ -27,6 +27,11 @@ header.top .wrap { display: flex; align-items: center; justify-content: space-be
 nav ul { list-style: none; display: flex; flex-wrap: wrap; gap: 4px 20px; margin: 0; padding: 0; }
 nav a { color: var(--muted); text-decoration: none; font-weight: 500; font-size: .95rem; }
 nav a:hover { color: var(--fg); }
+/* Seletor de idioma (PT | EN | ES | FR) */
+.langs { display: flex; align-items: center; gap: 2px; font-size: .85rem; font-weight: 600; }
+.langs a { color: var(--muted); text-decoration: none; padding: 4px 7px; border-radius: 6px; }
+.langs a:hover { color: var(--fg); background: var(--bg2); }
+.langs a[aria-current] { color: var(--accent-fg); background: var(--accent); }
 
 /* Botões */
 .btn { display: inline-block; padding: 12px 22px; border-radius: 10px; text-decoration: none; font-weight: 600;
